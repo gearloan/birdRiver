@@ -59,4 +59,4 @@ end
 gem 'slim'
 gem 'html2slim', '~> 0.2.0'
 
-gem "tailwindcss-rails", "~> 4.2"
+gem "tailwindcss-rails", "~> 4.4"
